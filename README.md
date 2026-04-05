@@ -1,15 +1,6 @@
-# Finance Data Processing and Access Control Backend
+# Finance Data Processing
 
-Spring Boot backend for a finance dashboard assessment. It covers user and role management, financial record CRUD, dashboard summary APIs, validation, and backend-enforced access control.
-
-## Stack
-
-- Java 17
-- Spring Boot 4
-- Spring MVC
-- Spring Data JPA
-- MySQL
-- MockMvc tests
+Spring Boot backend for a finance dashboard. It covers user and role management, financial record CRUD, dashboard summary APIs, validation, and backend-enforced access control.
 
 ## Design Notes
 
@@ -109,23 +100,3 @@ The API will start on `http://localhost:8080`.
 
 Make sure MySQL is running and the configured database exists before starting the app.
 
-## Testing
-
-```bash
-./mvnw test
-```
-
-The test suite covers:
-
-- admin-only user creation
-- blocked write access for viewers
-- analyst access to dashboard summaries
-- validation on invalid filter ranges
-- inactive user denial
-
-## Assumptions and Tradeoffs
-
-- Mock authentication was chosen over full token auth to keep the assignment focused on backend architecture and authorization behavior.
-- Records are hard deleted for simplicity.
-- Pagination and search are not included, but the current controller/service structure leaves room to add them cleanly.
-- Summary calculations are done in the service layer for readability; this is appropriate for the scope of the assignment and current dataset size.
