@@ -5,7 +5,6 @@ Spring Boot backend for a finance dashboard. It covers user and role management,
 ## Design Notes
 
 - Persistence uses MySQL and expects a local database named `fmsdb`.
-- Authentication is intentionally simplified for the assignment: every request sends an `X-User-Id` header, and the backend loads that user and enforces role checks server-side.
 - Roles:
   - `VIEWER`: read-only access to records and dashboard summaries
   - `ANALYST`: same read access as viewer, intended for insight consumption
